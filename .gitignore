@@ -1,46 +1,6 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Git Overview Project - .gitignore
 
-# Dependencies
-node_modules
-
-# Build outputs
-dist
-dist-ssr
-build/
-build/*
-*.local
-
-# Flutter build outputs
-/build/
-build/
-.flutter-plugins
-.flutter-plugins-dependencies
-
-# Dart tooling
-.dart_tool/
-.packages
-.pub-cache/
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-!.vscode/launch.json
-.idea
-.idea/
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
+# System files
 # macOS
 .DS_Store
 .AppleDouble
@@ -54,6 +14,49 @@ Desktop.ini
 # Linux
 *~
 
+# Editor directories and files
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# IntelliJ IDEA
+.idea
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Vim
+*.sw?
+
+# Build outputs
+# General
+/dist
+dist-ssr
+*.local
+
+# Flutter
+/build
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Dependencies
+node_modules
+.pub-cache/
+
+# Dart tooling
+.dart_tool/
+.packages
+
+# Testing
+/coverage
+
 # Local configuration files
 .env
 .env.local
@@ -61,10 +64,16 @@ Desktop.ini
 .env.test.local
 .env.production.local
 
-# Testing
-coverage/
-
 # Temporary files
 *.tmp
 *.temp
 .temp/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
